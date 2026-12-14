@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&display=swap');
+
+/* Farben aus dem Inspo-Bild */
+:root {
+  --creme: #f7f1e3;
+  --salbei: #c3c7ad;
+  --oliv: #3f4730;
+  --weinrot: #6e1f25;
+  --gold: #b99b62;
+}
+
+/* Äußerer Hintergrund (mit hintergrund.jpg, sonst nur Farbe) */
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: url('images/cover.JPG') center / cover fixed,
+              linear-gradient(120deg, #c9a57e, #d9d3bd 45%, #a9bab4) fixed !important;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.1rem;
+  color: #2f2a22;
+}
+
+/* Die Karte in der Mitte */
+.seite {
+  max-width: 1040px;
+  margin: 24px auto;
+  background: var(--creme);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Menü oben */
+.menue {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 16px;
+}
+.menue a {
+  color: var(--oliv);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+}
+.menue a:hover { color: var(--weinrot); }
+.menue span { color: #7d8560; font-size: 1.6rem; }
+
+/* Großes Titelbild (mit bild.jpg, sonst Gartengrün) */
+.titelbild {
+  text-align: center;
+  color: var(--creme);
+  padding: 80px 20px;
+  background: linear-gradient(rgba(30, 36, 18, 0.45), rgba(30, 36, 18, 0.6)),
+              url('images/bild.JPG') center / cover,
+              #56603f;
+}
+.titelbild h1 {
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 0;
+}
+.titelbild p { font-style: italic; font-size: 1.6rem; margin: 0; }
+
+/* Spitzenborte */
+.spitze {
+  height: 26px;
+  margin-top: -13px;
+  position: relative;
+  background:
+    radial-gradient(circle, var(--creme) 3px, #cfc4a8 4px, transparent 5px) 0 0 / 20px 13px repeat-x,
+    radial-gradient(circle at 50% 0, var(--creme) 11px, #d8cdb2 12px, transparent 13px) 0 13px / 26px 13px repeat-x,
+    linear-gradient(var(--creme), var(--creme)) 0 0 / 100% 13px no-repeat;
+}
+
+/* Inhalt */
+.inhalt { padding: 32px; }
+h2 {
+  text-align: center;
+  font-style: italic;
+  font-size: 2.4rem;
+  color: var(--oliv);
+}
+.zierde { text-align: center; color: #7d8560; font-size: 1.6rem; margin-bottom: 20px; }
+
+/* Tabelle */
+.table {
+  --bs-table-bg: transparent;
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  color: var(--weinrot);
+  border-bottom: 2px solid var(--gold);
+  text-align: left;
+  padding: 10px 8px;
+}
+.table td {
+  border-bottom: 1px solid #ddd2b8;
+  padding: 10px 8px;
+}
+.titel { font-style: italic; font-size: 1.25rem; }
+
+/* Formular */
+.karte {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--gold);
+  outline-offset: 6px;
+  background: #fbf7ec;
+}
+
+/* Weinroter Knopf */
+.knopf {
+  display: inline-block;
+  background: var(--weinrot);
+  color: var(--creme);
+  border: 0;
+  padding: 10px 34px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+.knopf:hover { background: #8a2a31; color: white; }
+
+/* Fußbereich in Salbeigrün */
+.fuss {
+  background: var(--salbei);
+  text-align: center;
+  padding: 30px;
+}
+.fuss p { font-style: italic; font-size: 1.8rem; color: var(--weinrot); }
+
+/* Handy */
+@media (max-width: 600px) {
+  .seite { margin: 0; }
+  .menue { gap: 16px; }
+  .inhalt { padding: 16px; }
+}
