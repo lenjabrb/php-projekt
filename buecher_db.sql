@@ -52,7 +52,14 @@ INSERT INTO `buecher` (`id`, `titel`, `autor`, `genre`, `seiten`, `erscheinungsj
 (6, 'Birthday Girl', 'Penelope Douglas', 'Roman', 432, 2023, 'Taschenbuch', 1, 5),
 (7, 'Wir fliegen, wenn wir fallen', 'Ava Reed', 'Jugendbuch', 304, 2017, 'Taschenbuch', 1, 4),
 (8, 'Summer of Hearts & Souls', 'Colleen Hoover', 'Roman', 320, 2022, 'Taschenbuch', 1, 3);
-
+(9, 'Reserve', 'Prinz Harry ', 'Biografie ', 512, 2023, 'Hardcover', 1, 3),
+(10, 'To cage a wild bird ', 'Brook Fast ', 'Fantasy', 448, 2025, 'Hardcover', 1, 4),
+(11, 'Hunger Games ', 'Suzanne Collins ', 'Fantasy ', 415, 2008, 'Taschenbuch', 1, 5),
+(12, 'Maze Runners', 'James Dasher ', 'Fantasy ', 496, 2009, 'Taschenbuch', 1, 4),
+(13, 'Divergent', 'Ventonica Roth', 'Fantasy ', 475, 2011, 'Taschenbuch', 1, 4),
+(14, 'The Predator ', 'RuNyx', 'Roman', 448, 2018, 'Taschenbuch', 1, 3),
+(15, 'Twisted Love', 'Ana Huang', 'Roman', 432, 2022, 'Taschenbuch', 1, 4),
+(16, 'Fourth Wing', 'Rebecca Yarros', 'Fantasy', 768, 2023, 'Taschenbuch', 1, 4);
 --
 -- Indizes der exportierten Tabellen
 --
